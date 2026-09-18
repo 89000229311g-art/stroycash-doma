@@ -1,5 +1,8 @@
 User-Agent: *
 Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
 Disallow: /page50644759.html
 Disallow: /page90369146.html
 Disallow: /page90369386.html
