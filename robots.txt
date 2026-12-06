@@ -1,4 +1,6 @@
-User-Agent: *
+# LOCAL REVIEW CANDIDATE. Does not grant access or set noindex.
+
+User-agent: *
 Disallow: /error
 Disallow: /form_handler.php
 Disallow: /files/
@@ -6,37 +8,95 @@ Disallow: /page
 Disallow: /page50644759.html
 Disallow: /page90369146.html
 Disallow: /page90369386.html
-Allow: /
 
-# AI search crawlers — explicitly allowed
-User-Agent: GPTBot
-Allow: /
+User-agent: GPTBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: ChatGPT-User
-Allow: /
+User-agent: ChatGPT-User
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: OAI-SearchBot
-Allow: /
+User-agent: OAI-SearchBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: anthropic-ai
-Allow: /
+User-agent: anthropic-ai
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: ClaudeBot
-Allow: /
+User-agent: ClaudeBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: PerplexityBot
-Allow: /
+User-agent: PerplexityBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: YouBot
-Allow: /
+User-agent: YouBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: CCBot
-Allow: /
+User-agent: CCBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: Googlebot
-Allow: /
+User-agent: Googlebot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
-User-Agent: YandexBot
-Allow: /
+User-agent: YandexBot
+Disallow: /error
+Disallow: /form_handler.php
+Disallow: /files/
+Disallow: /page
+Disallow: /page50644759.html
+Disallow: /page90369146.html
+Disallow: /page90369386.html
 
 Sitemap: https://doma.stroycash.ru/sitemap.xml
