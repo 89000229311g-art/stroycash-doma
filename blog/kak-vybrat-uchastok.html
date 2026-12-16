@@ -22,8 +22,8 @@
     "@type": "BlogPosting",
     "headline": "Как выбрать земельный участок для строительства дома: полный чеклист",
     "description": "10 вещей, которые нужно проверить перед покупкой земельного участка в Подмосковье. ИЖС или СНТ, коммуникации, грунт, документы — подробный чеклист от Строй Кэш.",
-    "datePublished": "1 июня 2026",
-    "dateModified": "1 июня 2026",
+    "datePublished": "2026-06-01",
+    "dateModified": "2026-12-16",
     "author": {
       "@type": "Organization",
       "name": "Строй Кэш",
@@ -162,6 +162,24 @@
     @media (max-width: 600px) {
       .header__nav { display: none; }
     }
+
+    .sc-step{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:16px;align-items:center}
+    .sc-step a,.cta a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;line-height:1.35;text-align:center;text-decoration:underline;text-underline-offset:4px;color:#33399e;font-size:16px;font-weight:600}
+    .sc-step .direct,.cta .cta__btn{padding:10px 16px;border-radius:9px;background:#393fa7;color:white;text-decoration:none}
+    .cta{background:#1c234b;padding:24px 18px;margin:32px 0}
+    .cta h3{margin:0 0 10px}.cta p{opacity:1;color:#eef0ff;font-size:16px;margin-bottom:12px}
+    .cta .cta__btn{background:white;color:#282f82}
+    .cta .other-way{display:flex;color:#fff;width:fit-content;margin:6px auto 0}
+    .header__phone{display:inline-flex;align-items:center;min-height:46px;white-space:nowrap}
+    .article-meta,.breadcrumb,.breadcrumb span{color:#53576a}
+    #home-contact{scroll-margin-top:94px}
+    @media(max-width:600px){
+      .sc-step a,.cta .cta__btn{width:100%}
+      .header{padding:0 14px;gap:6px;min-height:64px;height:auto;flex-wrap:wrap}
+      .header__logo{font-size:16px}.container{padding:0 16px}
+      .article-header{padding:16px 0;margin-bottom:20px}.article-meta{gap:4px 12px}
+      .article-header h1{margin-bottom:10px}
+    }
   </style>
 <style>
 /* sc-brand:start */
@@ -191,17 +209,18 @@ h1,h2,h3{overflow-wrap:anywhere}.hero-grid>*{min-width:0}@media(max-width:640px)
     <span>→</span>
     <a href="/blog">Блог</a>
     <span>→</span>
-    <span>Как выбрать земельный участок для строительства до...</span>
+    <span>Выбор участка</span>
   </nav>
 
   <header class="article-header">
     <span class="article-header__badge">Участки</span>
     <h1>Как выбрать земельный участок для строительства дома: полный чеклист</h1>
     <div class="article-meta">
-      <span>📅 1 июня 2026</span>
+      <time datetime="2026-12-16">Обновлено 16 декабря 2026</time>
       <span>⏱ 8 мин. чтения</span>
       <span>✍️ Строй Кэш</span>
     </div>
+    <div class="sc-step"><a class="direct" href="tel:+79303346176">Позвонить по участку</a><a href="/ychastok">Как проходит подбор участка</a></div>
   </header>
 
   <article class="article-body">
@@ -275,9 +294,10 @@ h1,h2,h3{overflow-wrap:anywhere}.hero-grid>*{min-width:0}@media(max-width:640px)
     </ul>
 
     <div class="cta">
-      <h3>Помогаем с подбором участка</h3>
-      <p>Строй Кэш знает Подмосковье. Подберём участок под ваш проект и бюджет — бесплатно.</p>
-      <a href="/ychastok" class="cta__btn">Подобрать участок →</a>
+      <h3>Что важно при подборе участка?</h3>
+      <p>Назовите направление, примерный размер дома и удобное время в пути. Расскажите, нужен ли подъезд к дому круглый год.</p>
+      <a href="tel:+79303346176" class="cta__btn">Позвонить по участку</a>
+      <a href="#home-contact" class="other-way">Связаться в MAX или по почте</a>
     </div>
  
   </article>
