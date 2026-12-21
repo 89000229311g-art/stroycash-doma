@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "9ec57416f6904f4bd626ff33485e16da1b73c05e",
+  "sourceByFile": {
+    "blog/karkasnyy-dom-tsena.html": "090a9a917ad9d7e0de04d6d78af792b5649caadf",
+    "blog/karkasnyy-vs-derevyannyy.html": "9ec57416f6904f4bd626ff33485e16da1b73c05e",
+    "blog/dom-pod-klyuch-chto-vkhodit.html": "9ec57416f6904f4bd626ff33485e16da1b73c05e"
+  },
+  "before": {
+    "blog/karkasnyy-dom-tsena.html": "2e844a33c6ba4ca3159592cf5d410a42bb275d88033bdfd39eb33a14b8ce3371",
+    "blog/karkasnyy-vs-derevyannyy.html": "be9b03accc0d1e1fd7b00d3c98a627611577e3d05e32fd03e829da66ea439be7",
+    "blog/dom-pod-klyuch-chto-vkhodit.html": "90187d09164e26e9954abc8916c1b45884efc64679aed285eefd94279557cd81",
+    "sitemap.xml": "bc528a1d2aa73057ced6dd0d4a6f4a946eeb2bbd7facac49f07ff4e1dafaece6"
+  },
+  "after": {
+    "blog/karkasnyy-dom-tsena.html": "53d9261a94e3c9b8d3fe9ac36c8617d13319ff3901b902d6764b58365d523771",
+    "blog/karkasnyy-vs-derevyannyy.html": "f0f1946304d791b54c4e2e40363f13dcd6efc7c4c2fa591efab3475f7f3abeda",
+    "blog/dom-pod-klyuch-chto-vkhodit.html": "811c7e864849149862708910aac55cc12eca9851db1d466128dd43ab310a3423",
+    "sitemap.xml": "c4e3bfa1d5cbc4e56bacc9266076a028653b760cf2f1bf44924681a005d8674d"
+  },
+  "pages": [
+    {
+      "file": "blog/karkasnyy-dom-tsena.html",
+      "url": "https://doma.stroycash.ru/blog/karkasnyy-dom-tsena"
+    },
+    {
+      "file": "blog/karkasnyy-vs-derevyannyy.html",
+      "url": "https://doma.stroycash.ru/blog/karkasnyy-vs-derevyannyy"
+    },
+    {
+      "file": "blog/dom-pod-klyuch-chto-vkhodit.html",
+      "url": "https://doma.stroycash.ru/blog/dom-pod-klyuch-chto-vkhodit"
+    }
+  ],
+  "fragment": "<aside aria-labelledby=\"related-house-photos\" style=\"max-width:900px;margin:32px auto;padding:24px;box-sizing:border-box;border:1px solid #e4e7ec;border-radius:12px;background:#f5f7fb;color:#14151a;font:16px/1.6 Arial,sans-serif;overflow-wrap:anywhere\"><h2 id=\"related-house-photos\" style=\"font-size:clamp(24px,4vw,30px);line-height:1.2\">Фотографии домов из портфолио</h2><p>Выберите объект, чтобы посмотреть отдельные ракурсы и подписи к снимкам.</p><ul style=\"padding-left:22px\"><li><a href=\"/case-lesnaya-podkova.html\" style=\"display:block;min-height:44px;padding:8px 0;color:#4348bd;text-decoration:underline\">Дом в посёлке «Лесная подкова» — 3 фотографии</a></li><li><a href=\"/case-dvoryanskoe-ozero.html\" style=\"display:block;min-height:44px;padding:8px 0;color:#4348bd;text-decoration:underline\">Дом у Дворянского озера в Королёве — 3 фотографии</a></li></ul></aside>\n"
+}
