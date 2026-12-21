@@ -1,0 +1,77 @@
+{
+  "sourceCommit": "76ddc968d25aac37bacf4320a90fb57c7eea7e6e",
+  "before": {
+    "index.html": "035ea71dfcdbe29d8c50735fb0c9521ce9fe3e5900a99952bc85a290457ea0b0",
+    "images/sc-home-lossless-1.webp": null,
+    "images/sc-home-lossless-2.webp": null,
+    "images/sc-home-lossless-3.webp": null
+  },
+  "after": {
+    "images/sc-home-lossless-1.webp": "a11e165a644b7865d4ffa3c76314c096fe9e8ec42213b66613e6c05ee7e11b3e",
+    "images/sc-home-lossless-2.webp": "8729ccc734612035c01913fe9b176da405316e48740d9b6325eb9b33130948d6",
+    "images/sc-home-lossless-3.webp": "ae5691bf989004bdbba419cd59d9d934e86f6156ac04bd154a60c434bebc2b0e",
+    "index.html": "1c468d93d0094b1965e2217aac304ad72a4de5b4c44a06cf62c3b3f3cf72aeae"
+  },
+  "sources": [
+    {
+      "original": "/images/tild3036-6661-4531-b165-346466353865__3_3.png",
+      "sha256": "508a6fadbfe9f7d248cbd9aa6eb8182000ab7391b9a86543c14ce9157838489f",
+      "originalBytes": 2529105,
+      "webp": "/images/sc-home-lossless-1.webp",
+      "webpBytes": 1684202,
+      "dimensions": [
+        1680,
+        945
+      ],
+      "decodedPixelsIdentical": true
+    },
+    {
+      "original": "/images/tild3233-3931-4365-a337-323062636565__5_1.png",
+      "sha256": "82010b93184a2f5830c91c42ce96a00c1d48fb3f25a5e2b7455f6093450525d5",
+      "originalBytes": 303080,
+      "webp": "/images/sc-home-lossless-2.webp",
+      "webpBytes": 159412,
+      "dimensions": [
+        1680,
+        945
+      ],
+      "decodedPixelsIdentical": true
+    },
+    {
+      "original": "/images/tild3435-3433-4831-b035-373563396334__4_4.png",
+      "sha256": "465cbf7b28830525fdf84552f1a9eadc5f23d8551b377dfd3df3a0be9353c2a7",
+      "originalBytes": 932034,
+      "webp": "/images/sc-home-lossless-3.webp",
+      "webpBytes": 593278,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "decodedPixelsIdentical": true
+    }
+  ],
+  "replacements": [
+    {
+      "old": "<img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Современный загородный дом с террасой\">",
+      "new": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-1.webp\"><img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Современный загородный дом с террасой\"></picture>"
+    },
+    {
+      "old": "<img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Кирпичный загородный дом\">",
+      "new": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-1.webp\"><img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Кирпичный загородный дом\"></picture>"
+    },
+    {
+      "old": "<img src=\"/images/tild3233-3931-4365-a337-323062636565__5_1.png\" alt=\"Планировка дома с кухней-гостиной\">",
+      "new": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-2.webp\"><img src=\"/images/tild3233-3931-4365-a337-323062636565__5_1.png\" alt=\"Планировка дома с кухней-гостиной\"></picture>"
+    },
+    {
+      "old": "<img src=\"/images/tild3435-3433-4831-b035-373563396334__4_4.png\" alt=\"Интерьер гостиной загородного дома\">",
+      "new": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-3.webp\"><img src=\"/images/tild3435-3433-4831-b035-373563396334__4_4.png\" alt=\"Интерьер гостиной загородного дома\"></picture>"
+    }
+  ],
+  "urls": [
+    "https://doma.stroycash.ru/",
+    "https://doma.stroycash.ru/requisites.html"
+  ],
+  "originalBytes": 3764219,
+  "webpBytes": 2436892
+}
