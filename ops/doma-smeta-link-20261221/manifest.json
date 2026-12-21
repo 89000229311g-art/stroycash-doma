@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "d6275743ff12296ea5f57f93a2ff69dd801ab652",
+  "before": {
+    "blog/dom-pod-klyuch-chto-vkhodit.html": "dedb9db38c8a801ab1e6e8d209c7cdb97ef90a85b801b7ab814f6627ce8a6b73",
+    "sitemap.xml": "e22e1a6350c7ecabe2b8fa20e29a8afea40ea5f370dbdeb2b516087b79483fdd"
+  },
+  "after": {
+    "blog/dom-pod-klyuch-chto-vkhodit.html": "90187d09164e26e9954abc8916c1b45884efc64679aed285eefd94279557cd81",
+    "sitemap.xml": "b1117e3e204131eed79d996fa9f90ba41c2c704a14841f79cdd64930bd236496"
+  }
+}
