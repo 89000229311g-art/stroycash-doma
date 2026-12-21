@@ -1,0 +1,124 @@
+{
+  "sourceCommit": "e05321d7f7cbf9c939df06f2c1126ae6400cbbbc",
+  "rightsSHA256": "e2825d4f25493f47277902c4a4a4fe8c6c577f63ff64b4a86b5eb69c9009139d",
+  "before": {
+    "index.html": "1c468d93d0094b1965e2217aac304ad72a4de5b4c44a06cf62c3b3f3cf72aeae",
+    "sitemap.xml": "b1117e3e204131eed79d996fa9f90ba41c2c704a14841f79cdd64930bd236496",
+    "images/sc-lesnaya-podkova-1.webp": null,
+    "images/sc-lesnaya-podkova-2.webp": null,
+    "images/sc-lesnaya-podkova-4.webp": null,
+    "case-lesnaya-podkova.html": null,
+    "images/sc-dvoryanskoe-ozero-1.webp": null,
+    "images/sc-dvoryanskoe-ozero-2.webp": null,
+    "images/sc-dvoryanskoe-ozero-3.webp": null,
+    "case-dvoryanskoe-ozero.html": null
+  },
+  "after": {
+    "images/sc-lesnaya-podkova-1.webp": "c5dfb66ba9caeff389e4e8986a8cb14f173fd971d1f140c6f74a5296919921c0",
+    "images/sc-lesnaya-podkova-2.webp": "176de287892738f682708a9921b1dece1ea05bc689a206ed573a60460c2ea296",
+    "images/sc-lesnaya-podkova-4.webp": "84c1a69cedc9363a0056d70f5b37b533d2d6c557315e6b1b199facf280082712",
+    "case-lesnaya-podkova.html": "2888eded3c1b010738144619632977042367a4a77d3ad738a2cb4516019bc026",
+    "images/sc-dvoryanskoe-ozero-1.webp": "cf824ed633467722c804b8ed0b7e40fb8b56de2c338224afdc5bd179576237fb",
+    "images/sc-dvoryanskoe-ozero-2.webp": "bb80db706c60affe513efbeda567f548313e6c65316eef4355f6f8d9f1553f55",
+    "images/sc-dvoryanskoe-ozero-3.webp": "071b52c584db99b749ae2f2640f41ecee29a5955c632265fc87c3b1448788944",
+    "case-dvoryanskoe-ozero.html": "8d84cc5e587ca40266ffa4b79023fe295cf7babf2e905e46a52f692e816274cb",
+    "index.html": "42d38434a5dedd2111a11dbdce988e0a4981046657e8a65a7da6f7d5983634ac",
+    "sitemap.xml": "bc528a1d2aa73057ced6dd0d4a6f4a946eeb2bbd7facac49f07ff4e1dafaece6"
+  },
+  "cases": [
+    {
+      "file": "case-lesnaya-podkova.html",
+      "url": "https://doma.stroycash.ru/case-lesnaya-podkova.html",
+      "name": "Дом в посёлке «Лесная подкова»",
+      "description": "На фотографиях из архивной галереи виден одноэтажный дом со светлой горизонтальной облицовкой, тёмными оконными рамами и крытой террасой.",
+      "media": [
+        {
+          "src": "/images/sc-lesnaya-podkova-1.webp",
+          "alt": "Общий вид светлого одноэтажного дома с крытой террасой и лестницей у входа",
+          "sha256": "c5dfb66ba9caeff389e4e8986a8cb14f173fd971d1f140c6f74a5296919921c0",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild3164-6262-4664-a330-376534653162__photo_54315144100457.jpg",
+          "archiveSHA256": "afc73531ae6c979fc4ed376dfc76eb82c6edf982c0283595e6eaf5033ead5f8c"
+        },
+        {
+          "src": "/images/sc-lesnaya-podkova-2.webp",
+          "alt": "Крытая угловая терраса на стойках и ряд высоких окон вдоль фасада",
+          "sha256": "176de287892738f682708a9921b1dece1ea05bc689a206ed573a60460c2ea296",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild3230-3237-4663-b036-373631376132__photo_54315144100457.jpg",
+          "archiveSHA256": "355a79b07507d2ca183441bf7ee7db52f9cd549a0d9059e5c859d6dc27c60fcc"
+        },
+        {
+          "src": "/images/sc-lesnaya-podkova-4.webp",
+          "alt": "Боковой фасад со светлой горизонтальной облицовкой и окнами в тёмных рамах",
+          "sha256": "84c1a69cedc9363a0056d70f5b37b533d2d6c557315e6b1b199facf280082712",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild6562-3763-4164-b363-353339356531__photo_54315144100457.jpg",
+          "archiveSHA256": "286be31ddf95ed108fb7e76132d9b2438597e16592502bd1c45fe081f6bda9d2"
+        }
+      ],
+      "archiveGalleryId": "1717671540179"
+    },
+    {
+      "file": "case-dvoryanskoe-ozero.html",
+      "url": "https://doma.stroycash.ru/case-dvoryanskoe-ozero.html",
+      "name": "Дом у Дворянского озера в Королёве",
+      "description": "Архивная галерея показывает бревенчатый дом в Королёве. На кадрах видны двускатные фронтоны, стойки террасы и деревянные балки у входа.",
+      "media": [
+        {
+          "src": "/images/sc-dvoryanskoe-ozero-1.webp",
+          "alt": "Угол бревенчатого дома с крытой террасой на круглых деревянных стойках",
+          "sha256": "cf824ed633467722c804b8ed0b7e40fb8b56de2c338224afdc5bd179576237fb",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild3530-3161-4166-b130-643064363065__photo_54315144100457.jpg",
+          "archiveSHA256": "c50c442d9e9848fb6f89e7bc9a716b998b4575b149b559331d07902b8d18aaf6"
+        },
+        {
+          "src": "/images/sc-dvoryanskoe-ozero-2.webp",
+          "alt": "Боковая бревенчатая стена с окном под двускатной кровлей",
+          "sha256": "bb80db706c60affe513efbeda567f548313e6c65316eef4355f6f8d9f1553f55",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild3134-3961-4732-b963-373665633361__photo_54315144100457.jpg",
+          "archiveSHA256": "7465eaae3b95124fec2e27afd9ea598b87b45b8639f12170bbcb85fe3b98fff2"
+        },
+        {
+          "src": "/images/sc-dvoryanskoe-ozero-3.webp",
+          "alt": "Вход под навесом, фронтоны и открытые балки террасы перед бревенчатым фасадом",
+          "sha256": "071b52c584db99b749ae2f2640f41ecee29a5955c632265fc87c3b1448788944",
+          "width": 1280,
+          "height": 960,
+          "archiveSource": "images/tild3438-3139-4465-b536-626561616336__photo_54315144100457.jpg",
+          "archiveSHA256": "5b37394737b5b292989a01877be35a279f6483b71a94977c01108948f2850d07"
+        }
+      ],
+      "archiveGalleryId": "1717671540271"
+    }
+  ],
+  "homeReplacements": [
+    {
+      "old": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-1.webp\"><img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Кирпичный загородный дом\"></picture>",
+      "new": "<a class=\"project-image-link\" href=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" aria-label=\"Открыть полностью: Современный дом с террасой\"><picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-1.webp\"><img src=\"/images/tild3036-6661-4531-b165-346466353865__3_3.png\" alt=\"Кирпичный загородный дом\"></picture></a>"
+    },
+    {
+      "old": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-2.webp\"><img src=\"/images/tild3233-3931-4365-a337-323062636565__5_1.png\" alt=\"Планировка дома с кухней-гостиной\"></picture>",
+      "new": "<a class=\"project-image-link\" href=\"/images/tild3233-3931-4365-a337-323062636565__5_1.png\" aria-label=\"Открыть полностью: Планировка первого этажа\"><picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-2.webp\"><img src=\"/images/tild3233-3931-4365-a337-323062636565__5_1.png\" alt=\"Планировка дома с кухней-гостиной\"></picture></a>"
+    },
+    {
+      "old": "<picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-3.webp\"><img src=\"/images/tild3435-3433-4831-b035-373563396334__4_4.png\" alt=\"Интерьер гостиной загородного дома\"></picture>",
+      "new": "<a class=\"project-image-link\" href=\"/images/tild3435-3433-4831-b035-373563396334__4_4.png\" aria-label=\"Открыть полностью: Интерьер и отделка\"><picture style=\"display:block\"><source type=\"image/webp\" srcset=\"/images/sc-home-lossless-3.webp\"><img src=\"/images/tild3435-3433-4831-b035-373563396334__4_4.png\" alt=\"Интерьер гостиной загородного дома\"></picture></a>"
+    }
+  ],
+  "homeStyles": [
+    "<style id=\"project-image-view-style\">.project-image-link{display:block;cursor:zoom-in}.project-image-link:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}</style>",
+    "<style id=\"archive-object-cards-style\">.archive-case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.archive-case-grid img{display:block;width:100%;height:230px;object-fit:cover;border-radius:6px;margin-bottom:16px}.archive-case-grid a{display:block}.archive-case-grid a:focus-visible{outline:3px solid var(--brand);outline-offset:4px}.archive-case-grid span{color:var(--brand);text-decoration:underline}@media(max-width:640px){.archive-case-grid{grid-template-columns:minmax(0,1fr)}}</style>"
+  ],
+  "homeFragments": [
+    "<p class=\"project-image-hint\">Нажмите на изображение, чтобы открыть его целиком.</p>",
+    "<div class=\"archive-objects\"><h3 style=\"margin-top:32px\">Фотографии объектов</h3><div class=\"archive-case-grid\"><article class=\"card\"><a href=\"/case-lesnaya-podkova.html\"><img src=\"/images/sc-lesnaya-podkova-1.webp\" width=\"1280\" height=\"960\" alt=\"Общий вид светлого одноэтажного дома с крытой террасой и лестницей у входа\" loading=\"lazy\" decoding=\"async\"><h3>Дом в посёлке «Лесная подкова»</h3><span>Посмотреть 3 фотографии</span></a></article><article class=\"card\"><a href=\"/case-dvoryanskoe-ozero.html\"><img src=\"/images/sc-dvoryanskoe-ozero-1.webp\" width=\"1280\" height=\"960\" alt=\"Угол бревенчатого дома с крытой террасой на круглых деревянных стойках\" loading=\"lazy\" decoding=\"async\"><h3>Дом у Дворянского озера в Королёве</h3><span>Посмотреть 3 фотографии</span></a></article></div></div>"
+  ]
+}

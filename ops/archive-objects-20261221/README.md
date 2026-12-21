@@ -1,0 +1,3 @@
+# Two independently sourced archive objects
+
+Owner confirmed repeat-publication rights for these exact six photos on 21 December in the existing Marketing conversation. Provenance is pinned to each source JPG and previously curated WebP. Two distinct case pages, six exact approved WebP files, home links and full-size opening of the existing examples, sitemap 9→11. No invented budget, completion date or work scope, no new forms or trackers. Existing image compression, contacts, legal pages, blog and original media retained. Backup /var/backups/sc-doma-archive-objects-20261221, ten-file SHA guard, exact originals/attributes, rollback refuses foreign edits. No service restart.
